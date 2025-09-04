@@ -1,0 +1,8 @@
+
+services:
+
+  app:
+    container_name: helloworld
+    image: adityazaware/hellowrold
+    ports:
+      - "8080:8080"
